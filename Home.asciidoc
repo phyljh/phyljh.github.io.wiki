@@ -1,4 +1,4 @@
-+``+Shell script study
+Shell script study
 ------------------------------------------------------------------------------------
 
 1. Shell Something Out
