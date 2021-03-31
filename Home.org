@@ -313,7 +313,7 @@ repeat wget -c http://www.example.com/software-0.1.tar.gz
 
 #!/bin/bash
 #Desc: Illustration of IFS
-line="root:x:0:0:root:/root:/bin/bash"
+line="root\:x:0:0:root:/root:/bin/bash"
 oldIFS=$IFS;
 IFS=":"
 count=0
