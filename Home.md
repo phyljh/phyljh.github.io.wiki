@@ -4,14 +4,14 @@ $printf "%-5s %-10s %-4.2f\n" 1 Sarath 80.3456    ( - left alignment)
 
 $echo -n " without new line"
 
-
+ 
 
 $echo -e "\e[1;31m This is red text \e[0m"
 
 reset = 0, black = 30, red = 31,
 green = 32, yellow = 33, blue = 34, magenta = 35, cyan = 36, and white = 37
 
-
+ 
 
 $echo -e "\e[1;42m Green Background \e[0m"
 
@@ -81,7 +81,7 @@ $ echo who is this | tee -
 
 /dev/null
 
-
+ 
 
 $ cat<<EOF>log.txt
 
@@ -90,7 +90,7 @@ This is a test log file
 Function: System statistics
 EOF
 
-
+ 
 
 $ exec 3<input.txt
 
@@ -117,7 +117,7 @@ $ echo ${!array_var[@]}
 
 $ echo ${#array_var[*]}
 
-
+ 
 
 $ declare -A fruits_value
 
@@ -127,7 +127,7 @@ $ $ echo "Apple costs ${fruits_value[apple]}"
 
 $ echo ${!fruits_value[*]}
 
-
+ 
 
 $ echo 'alias cmd="command seq"' >> ~/.bashrc
 
@@ -175,9 +175,9 @@ Saturday
 $ date "+%d %B %Y"
 20 May 2010
 
+ 
 
-
-
+ 
 
 #!/bin/bash
 #Filename: time_take.sh
@@ -191,7 +191,7 @@ echo Time taken to execute commands is $difference seconds
 
 ....
 
-
+ 
 
 ----------------------------------------------------33P
 
@@ -225,7 +225,7 @@ echo kkk
 
 set +x
 
-
+ 
 
 #!/bin/bash
 function DEBUG()
@@ -293,7 +293,7 @@ $ echo$out
 $ read -n 2 var
 $ echo $var
 
-
+ 
 
 $ read -st 2 -d":" var
 
@@ -333,25 +333,25 @@ do
 commands; # use $var
 done
 
-
+ 
 
 for i in {a..z}; do actions; done;
 
-
+ 
 
 for((i=0;i<10;i++))
 {
     commands; # Use $i
 }
 
-
+ 
 
 while condition
 do
     commands;
 done
 
-
+ 
 
 function fname()
 {
@@ -370,7 +370,7 @@ do
     echo $x;
 done
 
-
+ 
 
 --------------------------------------------------------------------P47
 
@@ -379,7 +379,7 @@ then
    commands;
 fi
 
-
+ 
 
 if condition;
 then
@@ -390,12 +390,12 @@ else
    commands;
 fi
 
-
+ 
 
 [ $var1 -ne 0 -a $var2 -gt 2 ] # using and -a
 [ $var1 -ne 0 -o var2 -gt 2 ] # OR -o
 
-
+ 
 
  [ -f $file_var ]: This returns true if the given variable holds a regular
 file path or filename
@@ -415,7 +415,7 @@ that is readable
  [ -L $var ]: This returns true if the given variable holds the path of
 a symlink
 
-
+ 
 
 fpath="/etc/passwd"
 if [ -e $fpath ]; then
@@ -426,7 +426,7 @@ fi
 
 ------------------------------------------------P50
 
-
+ 
 
 [[ $str1 = $str2 ]]
 
@@ -440,7 +440,7 @@ fi
 
 [[ -n $str1 ]]:
 
-
+ 
 
 str1="Not empty "
 str2=""
@@ -451,29 +451,29 @@ fi
 
 ------------------------------------------------------------------P51
 
+ 
 
+ 
 
-
-
-
+ 
 
 2 Have a Good Command
 
 $ echo 'Text through stdin' | cat - file.txt
 
-
+ 
 
 $ cat -s multi_blank.txt # Squeeze adjacent blank lines
 
-
+ 
 
 $ cat -T file.py
 
-
+ 
 
 $ cat -n lines.txt
 
-
+ 
 
 $ script -t 2> timing.log -a output.session
 
@@ -508,9 +508,9 @@ Block device b
 Socket s
 FIFO p
 
+ 
 
-
-
+ 
 
 $ find . -type f -atime -7 -print
 
@@ -518,95 +518,95 @@ $ find . -type f -atime 7 -print
 
 $ find . -type f -atime +7 -print
 
-
+ 
 
  -amin (access time)
  -mmin (modification time)
  -cmin (change time)
 
-
+ 
 
 $ find . -type f -amin +7 -print
 
 $ find . -type f -newer file.txt -print
 
-
+ 
 
 $ find . -type f -size +2k
 
 $ find . -type f -size -2G
 
-
+ 
 
 $ find . -type f -name "*.swp" -delete
 
-
+ 
 
 $ find . -type f -perm 644 -print
 
-
+ 
 
 $ find . -type f -user slynux -print
 
-
+ 
 
 $ find . -type f -user root -exec chown slynux {} \;
 
-
+ 
 
 $ find . -type f -mtime +10 -name "*.txt" -exec cp {} OLD \;
 
-
+ 
 
 $ find devel/source_path \( -name ".git" -prune \) -o \( -type f -print \)
 
-
+ 
 
 $find . -type f -name "*.txt" -print0 | xargs -0 rm -f
 
-
+ 
 
 $ cat args.txt | xargs -I {} ./cecho.sh -p {} -l
 
-
+ 
 
 $cat files.txt | ( while read arg; do cat $arg; done )
 
 ------------------------------------------------------------------------------P73
 
-
+ 
 
 $ echo 12345 | tr '0-9' '9876543210'
 
-
+ 
 
 $ echo "tr came, tr saw, tr conquered." | tr 'a-zA-Z' 'n-za-mN-ZA-M'
 
-
+ 
 
 $ tr '\t' ' ' < file.txt
 
-
+ 
 
 $ echo "Hello 123 world 456" | tr -d '0-9'
 Hello world
 
-
+ 
 
 $ echo hello 1 char 2 next 4 | tr -d -c '0-9 \n'
 
-
+ 
 
 $ echo "GNU is not UNIX. Recursive right ?" | tr -s ' '
 GNU is not UNIX. Recursive right ?
 
+ 
 
-
-
+ 
 
 $cat sum.txt | echo $[ $(tr '\n' '+' ) 0 ]
 
-
+ 
 
  alnum: Alphanumeric characters
  alpha: Alphabetic characters
@@ -620,31 +620,31 @@ $cat sum.txt | echo $[ $(tr '\n' '+' ) 0 ]
  upper: Uppercase characters
  xdigit: Hexadecimal characters
 
-
+ 
 
 $ tr '[:lower:]' '[:upper:]'
 
-
+ 
 
 --------------------------------------------------------------------------------------P77
 
 $ md5sum filename > file_sum.md5
 
-
+ 
 
 $ md5sum -c file_sum.md5
 
-
+ 
 
 -----------------------------------------------------------------------------------P79
 
-
+ 
 
 $ sort file1.txt file2.txt > sorted.txt
 
 $ sort file1.txt file2.txt -o sorted.txt
 
-
+ 
 
 $ sort -C file
 
@@ -654,11 +654,11 @@ $ sort -r file.txt
 
 $ sort -M file.txt (by months)
 
-
+ 
 
 $ sort -m sorted1.txt sorted2.txt
 
-
+ 
 
 # Sort reverse by column1
 $ sort -nrk 1 data.txt
@@ -669,47 +669,47 @@ $ sort -nrk 1 data.txt
 1 mac 2000
 # -nr means numeric and reverse
 
-
+ 
 
 $ sort -z data.txt | xargs -0
 
-
+ 
 
 $ uniq -z file.txt | xargs -0 rm
 
+ 
 
+ 
 
-
-
-
+ 
 
 ----------------------------------------------------------------------------P88
 
 $ filename=`mktemp`
 
-
+ 
 
 $ dirname=`mktemp -d`
 
-
+ 
 
 $ mktemp text.XX
 
 test.2tc
 
-
+ 
 
 ---------------------------------------------------------------------------P89
 
-
+ 
 
 $ split -b 10k data.file -d -a 4 split_file
 
-
+ 
 
 $ split -l 10 data.file
 
-
+ 
 
 $ csplit server.log /SERVER/ -n  2 -s {*} -f server -b "%02d.log"
 
@@ -751,13 +751,13 @@ read -p "Enter number:" no ;
 read -p "Enter name:" name
 echo You have entered $no, $name;
 
-
+ 
 
 $ echo -e "1\nhello\n" | ./interactive.sh
 
+ 
 
-
-
+ 
 
 #!/bin/bash
 
@@ -794,19 +794,19 @@ wait ${PIDARRAY[@]}
 
 ------------------------------------------------------------------------P102
 
+ 
 
-
-
+ 
 
 3 File in, File out
 
-
+ 
 
 $ dd if=/dev/zero of=junk.data bs=1M count=1
 
+ 
 
-
-
+ 
 
 $ sort A.txt -o A.txt ; sort B.txt -o B.txt
 
@@ -816,41 +816,41 @@ $ comm A.txt B.txt -3 | sed 's/^t//'
 
 $ file -b filename
 
-
+ 
 
 # chattr +i file
 
-
+ 
 
 # chattr -i file
 
 --------------------------------------------------------------------------P119
 
-
+ 
 
 $ seq 11 | head -n -5
 
 $ tail -n +(M+1)
 
-
+ 
 
 $ PID=$(pidof gedit)
 
 $ tail -f file.txt --pid $PID
 
+ 
 
+ 
 
-
-
-
+ 
 
 $ file -b filename
 
 ASCII text
 
+ 
 
-
-
+ 
 
 -------------------------------------------------------------------------------------------------------P122
 
@@ -858,13 +858,13 @@ while read line;
 do something
 done < filename
 
-
+ 
 
 <(find $path -type f -print)
 
+ 
 
-
-
+ 
 
 #!/bin/bash
 
@@ -886,9 +886,9 @@ do
 echo $ftype : ${statarray["$ftype"]}
 done
 
+ 
 
-
-
+ 
 
 $ seq 11 | head -n -5
 1
@@ -903,21 +903,18 @@ $ seq 11 | head -n -5
 
 6
 
+ 
 
+ 
 
-
-
-
+ 
 
 $ dmesg | tail -f
 
-
+ 
 
 $ PID=$(pidof Foo)
 $ tail -f file --pid $PID
-
-
-
 
 
 
