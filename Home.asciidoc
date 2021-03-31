@@ -1,3 +1,6 @@
+Shell script study
+------------------------------------------------------------------------------------
+
 1. Shell Something Out
 
 $printf "%-5s %-10s %-4.2f\n" 1 Sarath 80.3456    ( - left alignment)
