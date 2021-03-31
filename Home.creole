@@ -1,4 +1,4 @@
-1. Shell Something Out
+****1. Shell Something Out****
 
 $printf "%-5s %-10s %-4.2f\n" 1 Sarath 80.3456    ( - left alignment)
 
@@ -397,23 +397,22 @@ fi
 
  
 
- [ -f $file_var ]: This returns true if the given variable holds a regular
+[ -f $file_var ]: This returns true if the given variable holds a regular
 file path or filename
- [ -x $var ]: This returns true if the given variable holds a file path or
+[ -x $var ]: This returns true if the given variable holds a file path or
 filename that is executable
- [ -d $var ]: This returns true if the given variable holds a directory path
+[ -d $var ]: This returns true if the given variable holds a directory path
 or directory name
- [ -e $var ]: This returns true if the given variable holds an existing file
- [ -c $var ]: This returns true if the given variable holds the path of a
+[ -e $var ]: This returns true if the given variable holds an existing file
+[ -c $var ]: This returns true if the given variable holds the path of a
 character device file
- [ -b $var ]: This returns true if the given variable holds the path of a
+[ -b $var ]: This returns true if the given variable holds the path of a
 block device file
- [ -w $var ]: This returns true if the given variable holds the path of a file
+[ -w $var ]: This returns true if the given variable holds the path of a file
 that is writable
- [ -r $var ]: This returns true if the given variable holds the path of a file
+[ -r $var ]: This returns true if the given variable holds the path of a file
 that is readable
- [ -L $var ]: This returns true if the given variable holds the path of
-a symlink
+[ -L $var ]: This returns true if the given variable holds the path of a symlink
 
  
 
