@@ -1031,3 +1031,8 @@ $ cat sed_data.txt
 $ echo this is an example | sed 's/\w\+/[&]/g'
 [this] [is] [an] [example]
 ```
+
+```bash
+$ echo this is digit 7 in a number | sed 's/digit \([0-9]\)/\1/'
+this is 7 in a number
+```
