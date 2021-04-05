@@ -1,7 +1,7 @@
-Shell script study
+# Shell script study
 ------------------------------------------------------------------------------------
 
-1. Shell Something Out
+## *1. Shell Something Out*
 
 `$printf "%-5s %-10s %-4.2f\n" 1 Sarath 80.3456`    ( - left alignment)
 
@@ -497,7 +497,7 @@ fi
 
  
 
-*2 Have a Good Command*
+## *2 Have a Good Command*
 
 $ echo 'Text through stdin' | cat - file.txt
 
@@ -838,7 +838,7 @@ wait ${PIDARRAY[@]}
 
  
 
-*3 File in, File out*
+## *3 File in, File out*
 
  
 
