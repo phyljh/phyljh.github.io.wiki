@@ -1001,3 +1001,16 @@ abc,fghi
 abc,fghi
 
 ```
+
+---
+P158
+```
+$ sed 's/pattern/replace_string/' file
+$ cat file | sed 's/pattern/replace_string/'
+```
+```
+$ sed 's/text/replace/' file >newfile
+$ mv newfile file
+
+$ sed -i 's/text/replace/' file
+```
