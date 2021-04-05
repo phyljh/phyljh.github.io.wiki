@@ -973,4 +973,19 @@ P152
 ```bash
 $ grep "test" file* -lZ | xargs -0 rm
 ```
+---
+P156
+```
+$ cat delimited_data.txt
+No;Name;Mark;Percent
+1;Sarath;45;90
+2;Alex;49;98
+3;Anu;45;90
+$ cut -f2 -d";" delimited_data.txt
+Name
+Sarath
+Alex
+Anu
+```
+
 
