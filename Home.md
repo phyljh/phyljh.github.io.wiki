@@ -679,7 +679,7 @@ $ md5sum -c file_sum.md5
 -----------------------------------------------------------------------------------P79
 
  
-
+```bash
 $ sort file1.txt file2.txt > sorted.txt
 
 $ sort file1.txt file2.txt -o sorted.txt
@@ -716,8 +716,8 @@ $ sort -z data.txt | xargs -0
  
 
 $ uniq -z file.txt | xargs -0 rm
+```
 
- 
 
  
 
