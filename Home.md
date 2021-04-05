@@ -864,10 +864,11 @@ $ file -b filename
 
 # chattr -i file
 
---------------------------------------------------------------------------P119
+---
+P119
 
  
-
+```bash
 $ seq 11 | head -n -5
 
 $ tail -n +(M+1)
@@ -885,27 +886,27 @@ $ tail -f file.txt --pid $PID
  
 
 $ file -b filename
-
+```
 ASCII text
 
  
 
  
 
--------------------------------------------------------------------------------------------------------P122
-
+----
+P122
+```bash
 while read line;
 do something
 done < filename
-
+```
  
-
 <(find $path -type f -print)
 
  
 
  
-
+```bash
 #!/bin/bash
 
 if [ $# -ne 1 ];
@@ -925,7 +926,7 @@ for ftype in "${!statarray[@]}";
 do
 echo $ftype : ${statarray["$ftype"]}
 done
-
+```
  
 
  
@@ -958,6 +959,7 @@ $ tail -f file --pid $PID
 
 ---
 P152
+## *4 Texting and Drivint*
 ```bash
 $ grep "test" file* -lZ | xargs -0 rm
 ```
