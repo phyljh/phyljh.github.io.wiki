@@ -5,47 +5,47 @@ Shell script study
 
 `$printf "%-5s %-10s %-4.2f\n" 1 Sarath 80.3456`    ( - left alignment)
 
-$echo -n " without new line"
+`$echo -n " without new line"`
 
  
 
-$echo -e "\e[1;31m This is red text \e[0m"
+`$echo -e "\e[1;31m This is red text \e[0m"`
 
 reset = 0, black = 30, red = 31,
 green = 32, yellow = 33, blue = 34, magenta = 35, cyan = 36, and white = 37
 
  
 
-$echo -e "\e[1;42m Green Background \e[0m"
+`$echo -e "\e[1;42m Green Background \e[0m"`
 
 reset = 0, black = 40, red = 41, green = 42, yellow = 43, blue = 44,
 magenta = 45, cyan = 46, and white=47
 
 ------------------------------------------------------------------------
 
-$ pgrep gedit
+`$ pgrep gedit`
 
-$ cat /proc/XXXX/environ | tr '\0' '\n'
+`$ cat /proc/XXXX/environ | tr '\0' '\n'`
 
 ---------------------------------------------------------------------------------------------
 
-export PATH="$PATH:/home/user/bin"
+`export PATH="$PATH:/home/user/bin"`
 
 ------------------------------------------------------------------------------------------
 
-$ var=12345678901234567890
+```$ var=12345678901234567890
 $ echo ${#var}
-20
+20```
 
 ------------------------------------------------------------------------------------------
 
-prepend() { [ -d "$2" ] && eval $1=\"$2':'\$$1\" && export $1; }
+```prepend() { [ -d "$2" ] && eval $1=\"$2':'\$$1\" && export $1; }
 
-prepend() { [ -d "$2" ] && eval $1=\"$2\$\{$1:+':'\$$1\}\" && export $1 ; }
+prepend() { [ -d "$2" ] && eval $1=\"$2\$\{$1:+':'\$$1\}\" && export $1 ; }```
 
 ---------------------------------------------------------------------------------------------
 
-$ let no+=6
+```$ let no+=6
 
 $ result=$[ $no1 + 5 ]
 
@@ -62,11 +62,11 @@ $ echo "scale=2;3/8" | bc
 $ echo "obase=10;ibase=2;$no" | bc
 
 $ echo "sqrt(100)" | bc #Square root
-$ echo "10^10" | bc #Square
+$ echo "10^10" | bc #Square```
 
 ---------------------------------------------------------------------------------------------
 
-$ cmd 2>stderr.txt 1>stdout.txt
+```$ cmd 2>stderr.txt 1>stdout.txt
 
 $ cmd 2>&1 output.txt 
 
@@ -82,30 +82,30 @@ $ echo who is this | tee -
 
 /dev/stdout
 
-/dev/null
+/dev/null```
 
  
 
-$ cat<<EOF>log.txt
+```$ cat<<EOF>log.txt
 
 LOG FILE HEADER
 This is a test log file
 Function: System statistics
-EOF
+EOF```
 
  
 
-$ exec 3<input.txt
+```$ exec 3<input.txt
 
 $ cat <& 3
 
 $ exec 5>>input.txt
 
-$ echo appended line >&5
+$ echo appended line >&5```
 
 ---------------------------------------------------------------------------------------------------
 
-$ array_var=(1 2 3 4 5 6)
+```$ array_var=(1 2 3 4 5 6)
 
 $ array_var[1]="test2"
 
@@ -134,7 +134,7 @@ $ echo ${!fruits_value[*]}
 
 $ echo 'alias cmd="command seq"' >> ~/.bashrc
 
-$ \command
+$ \command```
 
 ----------------------------------------------------------------------------------------------------
 P30
