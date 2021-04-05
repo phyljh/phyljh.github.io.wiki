@@ -1014,3 +1014,4 @@ $ mv newfile file
 
 $ sed -i 's/text/replace/' file
 ```
+`$ sed 's/pattern/replace_string/g' file`
