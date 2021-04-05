@@ -1015,3 +1015,7 @@ $ mv newfile file
 $ sed -i 's/text/replace/' file
 ```
 `$ sed 's/pattern/replace_string/g' file`
+
+```$ echo thisthisthisthis | sed 's/this/THIS/3g'
+thisthisTHISTHIS
+```
