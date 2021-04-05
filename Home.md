@@ -958,8 +958,18 @@ $ PID=$(pidof Foo)
 $ tail -f file --pid $PID
 
 ---
+## *4 Texting and Driving*
+---
+P144
+```
+To match an IP address, we can write the regex as follows:
+[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}
+Or:
+[[:digit:]]{1,3}\.[[:digit:]]{1,3}\.[[:digit:]]{1,3}\.[[:digit:]]
+{1,3}
+```
+---
 P152
-## *4 Texting and Drivint*
 ```bash
 $ grep "test" file* -lZ | xargs -0 rm
 ```
