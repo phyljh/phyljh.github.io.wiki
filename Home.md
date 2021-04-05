@@ -82,13 +82,14 @@ $ cmd 2>/dev/null
 $ cat a* | tee -a out.txt | cat -n
 
 $ echo who is this | tee -
+```
 
 /dev/stdin
 
 /dev/stdout
 
 /dev/null
-```
+
 
  
 
