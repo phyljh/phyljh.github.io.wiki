@@ -1036,3 +1036,8 @@ $ echo this is an example | sed 's/\w\+/[&]/g'
 $ echo this is digit 7 in a number | sed 's/digit \([0-9]\)/\1/'
 this is 7 in a number
 ```
+
+```bash
+$ echo seven EIGHT | sed 's/\([a-z]\+\) \([A-Z]\+\)/\2 \1/'
+EIGHT seven
+```
