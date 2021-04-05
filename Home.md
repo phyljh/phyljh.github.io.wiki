@@ -857,12 +857,10 @@ $ comm A.txt B.txt -3 | sed 's/^t//'
 $ file -b filename
 
  
-
+```bash
 # chattr +i file
-
- 
-
 # chattr -i file
+```
 
 ---
 P119
