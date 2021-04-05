@@ -323,7 +323,7 @@ done
 repeat wget -c http://www.example.com/software-0.1.tar.gz
 
 --------------------------------------------------------------------------------P44
-
+```bash
 #!/bin/bash
 
 #Desc: Illustration of IFS
@@ -351,6 +351,7 @@ done;
 IFS=$oldIFS
 
 echo $user\'s shell is $shell;
+```
 
 
 -----------------------------------------------------------------------P46
