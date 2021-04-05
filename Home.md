@@ -1020,3 +1020,5 @@ $ sed -i 's/text/replace/' file
 $ echo thisthisthisthis | sed 's/this/THIS/3g'
 thisthisTHISTHIS
 ```
+`$ sed '/^$/d' file`
+
