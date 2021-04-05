@@ -65,7 +65,8 @@ $ echo "scale=2;3/8" | bc
 $ echo "obase=10;ibase=2;$no" | bc
 
 $ echo "sqrt(100)" | bc #Square root
-$ echo "10^10" | bc #Square```
+$ echo "10^10" | bc #Square
+```
 
 ---------------------------------------------------------------------------------------------
 
@@ -86,7 +87,8 @@ $ echo who is this | tee -
 
 /dev/stdout
 
-/dev/null```
+/dev/null
+```
 
  
 
@@ -96,7 +98,8 @@ $ cat<<EOF>log.txt
 LOG FILE HEADER
 This is a test log file
 Function: System statistics
-EOF```
+EOF
+```
 
  
 
@@ -107,7 +110,8 @@ $ cat <& 3
 
 $ exec 5>>input.txt
 
-$ echo appended line >&5```
+$ echo appended line >&5
+```
 
 ---------------------------------------------------------------------------------------------------
 
@@ -141,7 +145,8 @@ $ echo ${!fruits_value[*]}
 
 $ echo 'alias cmd="command seq"' >> ~/.bashrc
 
-$ \command```
+$ \command
+```
 
 ----------------------------------------------------------------------------------------------------
 P30
