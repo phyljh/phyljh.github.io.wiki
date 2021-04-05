@@ -956,5 +956,9 @@ $ dmesg | tail -f
 $ PID=$(pidof Foo)
 $ tail -f file --pid $PID
 
-
+---
+P152
+```bash
+$ grep "test" file* -lZ | xargs -0 rm
+```
 
