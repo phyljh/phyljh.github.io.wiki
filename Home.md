@@ -986,6 +986,18 @@ Name
 Sarath
 Alex
 Anu
+
+
+$ cat range_fields.txt
+abcdefghijklmnopqrstuvwxyz
+abcdefghijklmnopqrstuvwxyz
+abcdefghijklmnopqrstuvwxyz
+abcdefghijklmnopqrstuvwxy
+
+$ cut range_fields.txt -c1-3,6-9 --output-delimiter ","
+abc,fghi
+abc,fghi
+abc,fghi
+abc,fghi
+
 ```
-
-
