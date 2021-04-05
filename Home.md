@@ -852,7 +852,8 @@ $ sort A.txt -o A.txt ; sort B.txt -o B.txt
 
 $ comm A.txt B.txt -3 | sed 's/^t//'
 
-----------------------------------------------------------------------------P110
+---
+P110
 
 $ file -b filename
 
