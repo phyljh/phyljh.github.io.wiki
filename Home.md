@@ -1027,3 +1027,7 @@ $ sed -i 's/\b[0-9]\{3\}\b/NUMBER/g' sed_data.txt
 $ cat sed_data.txt
 11 abc NUMBER this 9 file contains NUMBER 11 88 numbers 0000
 ```
+```bash
+$ echo this is an example | sed 's/\w\+/[&]/g'
+[this] [is] [an] [example]
+```
