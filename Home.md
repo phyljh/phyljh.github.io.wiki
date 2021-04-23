@@ -1043,6 +1043,9 @@ $ echo seven EIGHT | sed 's/\([a-z]\+\) \([A-Z]\+\)/\2 \1/'
 EIGHT seven
 ```
 ---
+P162
+awk 'BEGIN{ print "start" } pattern { commands } END{ print "end" }' file
+
 P163
 ```bash
 $ echo -e "line1\nline2" | awk 'BEGIN{ print "Start" } { print } END{
@@ -1052,3 +1055,4 @@ line1
 line2
 End
 ```
+
