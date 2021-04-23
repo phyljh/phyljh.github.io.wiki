@@ -1046,6 +1046,9 @@ EIGHT seven
 P162
 
 awk 'BEGIN{ print "start" } pattern { commands } END{ print "end" }' file
+```bash
+$ awk 'BEGIN { i=0 } { i++ } END{ print i}' filename
+```
 
 P163
 ```bash
