@@ -1060,3 +1060,9 @@ line2
 End
 ```
 
+P167
+---
+```bash
+$ echo | awk '{ "grep root /etc/passwd" | getline cmdout ; print cmdout
+}'
+```
