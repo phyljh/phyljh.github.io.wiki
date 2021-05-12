@@ -647,7 +647,7 @@ GNU is not UNIX. Recursive right ?
 $cat sum.txt | echo $[ $(tr '\n' '+' ) 0 ]
 ```
  
-
+```
  alnum: Alphanumeric characters
  alpha: Alphabetic characters
  cntrl: Control (nonprinting) characters
@@ -659,6 +659,7 @@ $cat sum.txt | echo $[ $(tr '\n' '+' ) 0 ]
  space: Whitespace characters
  upper: Uppercase characters
  xdigit: Hexadecimal characters
+```
 
  
 
