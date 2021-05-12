@@ -1049,7 +1049,7 @@ awk 'BEGIN{ print "start" } pattern { commands } END{ print "end" }' file
 ```bash
 $ awk 'BEGIN { i=0 } { i++ } END{ print i}' filename
 ```
-
+---
 P163
 ```bash
 $ echo -e "line1\nline2" | awk 'BEGIN{ print "Start" } { print } END{
@@ -1060,9 +1060,9 @@ line2
 End
 ```
 
-P167
+
 ---
+P167
 ```bash
-$ echo | awk '{ "grep root /etc/passwd" | getline cmdout ; print cmdout
-}'
+$ echo | awk '{ "grep root /etc/passwd" | getline cmdout ; print cmdout }'
 ```
