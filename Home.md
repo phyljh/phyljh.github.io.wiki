@@ -1070,3 +1070,10 @@ $ echo | awk '{ "grep root /etc/passwd" | getline cmdout ; print cmdout }'
 ```bash
 echo | awk '{ for(i=0;i<10;i++) { print i; }}'
 ```
+
+---
+P246
+```
+# ifconfig eth0 hw ether 00:1c:bf:87:25:d5
+```
+
