@@ -1067,6 +1067,5 @@ P167
 $ echo | awk '{ "grep root /etc/passwd" | getline cmdout ; print cmdout }'
 ```
 ```bash
-echo | awk '{ for(i=0;i<10
-;i++) { print i; }}'
+echo | awk '{ for(i=0;i<10;i++) { print i; }}'
 ```
