@@ -615,7 +615,7 @@ $cat files.txt | ( while read arg; do cat $arg; done )
 ------------------------------------------------------------------------------P73
 
  
-
+```bash
 $ echo 12345 | tr '0-9' '9876543210'
 
  
@@ -645,7 +645,7 @@ GNU is not UNIX. Recursive right ?
  
 
 $cat sum.txt | echo $[ $(tr '\n' '+' ) 0 ]
-
+```
  
 
  alnum: Alphanumeric characters
