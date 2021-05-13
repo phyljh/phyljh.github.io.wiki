@@ -1077,3 +1077,12 @@ P246
 # ifconfig eth0 hw ether 00:1c:bf:87:25:d5
 ```
 
+```
+# route add default gw 192.168.0.1 wlan0
+```
+
+---
+P259
+```
+$ ssh mec@192.168.0.1 "echo user: $(whoami);echo OS: $(uname)"
+```
