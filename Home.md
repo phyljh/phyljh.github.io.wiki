@@ -1086,3 +1086,15 @@ P259
 ```
 $ ssh mec@192.168.0.1 "echo user: $(whoami);echo OS: $(uname)"
 ```
+```
+ssh -X jaehyunlee@10.177.196.68 "code"
+
+```
+```
+$ scp -r /home/slynux user@remotehost:/home/backups
+```
+
+```
+$ ssh-keygen -t rsa
+```
+
