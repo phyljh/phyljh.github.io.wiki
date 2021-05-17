@@ -1098,3 +1098,12 @@ $ scp -r /home/slynux user@remotehost:/home/backups
 $ ssh-keygen -t rsa
 ```
 
+```
+$ ssh USER@REMOTE_HOST "cat >> ~/.ssh/authorized_keys" < ~/.ssh/id_rsa.pub
+```
+
+```
+# sshfs -o allow_other user@remotehost:/home/path /mnt/mountpoint
+# umount /mnt/mountpoint
+```
+
