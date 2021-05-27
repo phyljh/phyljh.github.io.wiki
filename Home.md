@@ -1156,5 +1156,14 @@ EOF
 - Month (1 - 12)
 - Weekday (0 - 6)
 - COMMAND (the script or command to be executed at the specified time)
+@reboot command
+
+$ crontab -l
+
 ```
+```
+$ import -window root screenshot.png
+$ import -window window_id screenshot.png
+```
+
 
