@@ -1107,3 +1107,29 @@ $ ssh USER@REMOTE_HOST "cat >> ~/.ssh/authorized_keys" < ~/.ssh/id_rsa.pub
 # umount /mnt/mountpoint
 ```
 
+---
+P280
+```
+$ du -a DIRECTORY
+$ du file1 file2
+$ du -h
+$ du -c DIRECTORY
+$ du --max-depth 2 DIRECTORY
+$ du -ak /home/slynux | sort -nrk 1 | head -n 4
+$ find . -type f -exec du -k {} \; | sort -nrk 1 | head
+```
+---
+P285
+```
+$ time COMMAND
+$ /usr/bin/time -a -o output.txt COMMAND
+$ /usr/bin/time -f "Time: %e %U %S" -o lll.txt
+$ /usr/bin/time -f "Time: %U" uname> command_output.txt 2>time.log
+```
+```
+$ who
+$ w
+$ users
+$ uptime
+```
+
