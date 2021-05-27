@@ -1132,4 +1132,29 @@ $ w
 $ users
 $ uptime
 ```
+```
+$ hostname
+$ uname -n
+$ uname -a
+$ uname -r
+$ uname -m
+
+$ uname -m
+$ cat /proc/cpuinfo
+$ cat /proc/meminfo | head -1
+$ cat /proc/partitions
+```
+
+```
+$ crontab -e
+$ crontab<<EOF
+02 * * * * /home/slynux/script.sh
+EOF
+- Minute (0 - 59)
+- Hour (0 - 23)
+- Day (1 - 31)
+- Month (1 - 12)
+- Weekday (0 - 6)
+- COMMAND (the script or command to be executed at the specified time)
+```
 
