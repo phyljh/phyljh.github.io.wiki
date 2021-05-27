@@ -1127,6 +1127,24 @@ $ /usr/bin/time -f "Time: %e %U %S" -o lll.txt
 $ /usr/bin/time -f "Time: %U" uname> command_output.txt 2>time.log
 ```
 ```
+$ kill -l
+$ kill PID
+$ kill -s SIGNAL PID
+ SIGHUP 1: Hangup detection on death of the controlling process or terminal
+ SIGINT 2: Signal which is emitted when Ctrl + C is pressed
+ SIGKILL 9: Signal used to force kill the process
+ SIGTERM 15: Signal used to terminate a process by default
+ SIGTSTP 20: Signal emitted when Ctrl + Z is pressed
+$ kill -s SIGKILL PROCESS_ID
+$ kill -9 PROCESS_ID
+
+$ killall process_name
+$ killall -9 gedit
+
+
+```
+
+```
 $ who
 $ w
 $ users
