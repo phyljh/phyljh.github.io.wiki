@@ -39,5 +39,10 @@
 
 #docker run -i -t --name myubuntu -p 80:80 ubuntu:18.04
 
+#docker run -d --name wordpressdb -e MYSQL_ROOT_PASSWORD=password -e MYSQL_DATABASE=wordpress mysql:5.7
+
+#docker run -d -e WORDPRESS_DB_HOST=mysql -e WORDPRESS_DB_USER=root -e WORDPRESS_DB_PASSWORD=password --name wordpress --link wordpressdb:mysql -p 80 wordpress
+
+
 ```
 ---
