@@ -37,6 +37,7 @@
 
 #docker rm $(docker ps -a -q)
 
+#docker run -i -t --name myubuntu -p 80:80 ubuntu:18.04
 
 ```
 ---
