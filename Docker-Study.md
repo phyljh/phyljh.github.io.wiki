@@ -43,6 +43,8 @@
 
 #docker run -d -e WORDPRESS_DB_HOST=mysql -e WORDPRESS_DB_USER=root -e WORDPRESS_DB_PASSWORD=password --name wordpress --link wordpressdb:mysql -p 80 wordpress
 
+#docker exec -i -t wordpressdb /bin/bash
+
 
 ```
 ---
