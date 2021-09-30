@@ -46,6 +46,13 @@
 
 #docker exec -i -t wordpressdb /bin/bash
 
+#docker volume create --name myvolume
+
+#docker volume ls
+
+#docker inspect --type volume myvolume
+
+
 
 ```
 ---
