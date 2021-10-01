@@ -52,6 +52,7 @@
 
 #docker inspect --type volume myvolume
 
+#docker volume prune
 
 
 ```
