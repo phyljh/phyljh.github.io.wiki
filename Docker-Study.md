@@ -52,7 +52,13 @@
 
 #docker inspect --type volume myvolume
 
+#docker run -i -t --name volume_auto -v /root ubuntu:14.04
+
+#docker container inspect volume_auto
+
 #docker volume prune
+
+
 
 
 ```
