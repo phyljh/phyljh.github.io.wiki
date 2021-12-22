@@ -58,6 +58,11 @@
 
 #docker volume prune
 
+#docker network ls
+
+#docker network inspect bridge
+
+
 
 
 
