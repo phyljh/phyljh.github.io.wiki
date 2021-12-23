@@ -62,6 +62,12 @@
 
 #docker network inspect bridge
 
+#docker network create --driver bridge --subnet=172.72.0.0/16 --ip-range=172.72.0.0/24 --gateway=172.72.0.1 mybridge
+
+#docker run -i -t --name mynetwork_container --net mybridge ubuntu:20.04
+
+#docker network connect mybridge mynetwork_container
+
 
 
 
