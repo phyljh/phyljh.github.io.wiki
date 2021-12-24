@@ -68,6 +68,9 @@
 
 #docker network connect mybridge mynetwork_container
 
+#docker run -i -t --name network_host --net host ubuntu:20.04
+
+
 
 
 
