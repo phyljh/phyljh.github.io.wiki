@@ -70,8 +70,17 @@
 
 #docker run -i -t --name network_host --net host ubuntu:20.04
 
+#docker run -i -t -d --name network_container_2 --net container:network_container_1
 
 
+
+
+
+#docker commit -a "phyljh" -m "my first commit" commit_test commit_test:first
+
+#docker save -o ubuntu_20_04.tar ubuntu:20.04
+
+#docker load -i ubuntu_20_04.tar
 
 
 
